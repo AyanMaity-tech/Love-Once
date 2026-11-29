@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10080e">
+
+<title>For You, Always ♡</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+  --bg: #10080e;
+  --panel: #1d1019;
+  --pink: #f0a9c2;
+  --rose: #c87594;
+  --gold: #dfc18c;
+  --cream: #fff4ed;
+  --muted: #c9b3be;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--cream);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background: radial-gradient(
+    ellipse at 50% -10%,
+    #56263c 0%,
+    #24121d 42%,
+    #10080e 78%
+  );
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  opacity: .12;
+  background-image: radial-gradient(
+    #fff .6px,
+    transparent .6px
+  );
+  background-size: 25px 25px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+.serif {
+  font-family: 'Playfair Display', serif;
+}
+
+/* HERO SECTION */
+
+.hero {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 35px 20px;
+  position: relative;
+}
+
+.hero-inner {
+  max-width: 760px;
+}
+
+.eyebrow {
+  font-size: .68rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.hero h1 {
+  font: 500 clamp(3.2rem, 10vw, 7rem)/.98
+  'Playfair Display', serif;
+  margin: 24px 0 20px;
+  letter-spacing: -2px;
+}
+
+.hero h1 em {
+  color: var(--pink);
+  font-weight: 500;
+}
+
+.hero-copy {
+  max-width: 530px;
+  margin: 0 auto 30px;
+  color: #e3ccd6;
+  line-height: 1.9;
+  font-size: .98rem;
+}
+
+.heart-mark {
+  color: var(--pink);
+  font-size: 2rem;
+  display: inline-block;
+  filter: drop-shadow(0 0 18px #f0a9c2aa);
+  animation: heartbeat 2s infinite;
+}
+
+@keyframes heartbeat {
+  50% {
+    transform: scale(1.16);
+  }
+}
+
+.primary,
+.secondary {
+  border-radius: 999px;
+  padding: 14px 25px;
+  border: 1px solid #eeb1c7;
+  transition: .25s;
+  font-weight: 600;
+}
+
+.primary {
+  background: linear-gradient(
+    120deg,
+    #f4c2d2,
+    #d982a3
+  );
+  color: #28111c;
+  box-shadow: 0 10px 35px #d982a333;
+}
+
+.secondary {
+  background: #ffffff08;
+  color: var(--cream);
+  border-color: #ffffff35;
+}
+
+.primary:hover,
+.secondary:hover {
+  transform: translateY(-3px);
+}
+
+.scroll-note {
+  margin-top: 55px;
+  color: #b99eaa;
+  font-size: .7rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+  width: min(900px, 100%);
+  margin: auto;
+  padding: 100px 22px;
+  text-align: center;
+}
+
+.section-tag {
+  font-size: .67rem;
+  letter-spacing: 3.5px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+h2 {
+  font: 500 clamp(2.2rem, 6vw, 3.7rem)/1.12
+  'Playfair Display', serif;
+  margin: 15px 0 20px;
+}
+
+.intro {
+  max-width: 590px;
+  margin: 0 auto;
+  color: #d7c2cb;
+  line-height: 1.9;
+}
+
+.rule {
+  height: 1px;
+  width: 65px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--gold),
+    transparent
+  );
+  margin: 27px auto;
+}
+
+/* LOVE LETTER */
+
+.letter-card {
+  max-width: 680px;
+  margin: 35px auto 0;
+  padding: clamp(24px, 5vw, 45px);
+  border: 1px solid #dfc18c55;
+  border-radius: 22px;
+  background: linear-gradient(
+    145deg,
+    #ffffff0b,
+    #ffffff03
+  );
+  box-shadow: 0 25px 80px #0004;
+  text-align: left;
+  position: relative;
+}
+
+.letter-card::before {
+  content: "“";
+  position: absolute;
+  top: -22px;
+  left: 22px;
+  font: 5rem 'Playfair Display', serif;
+  color: #e9b2c788;
+}
+
+.letter-card p {
+  color: #eadbe1;
+  line-height: 2;
+  margin: 12px 0;
+}
+
+.signature {
+  color: var(--pink) !important;
+  font: italic 1.25rem 'Playfair Display', serif !important;
+}
+
+/* SINGLE PHOTO */
+
+.photo-frame {
+  max-width: 480px;
+  margin: 38px auto 0;
+  padding: 12px;
+  border: 1px solid #dfc18c88;
+  border-radius: 20px;
+  background: linear-gradient(
+    145deg,
+    #f4d8df,
+    #8f536b 45%,
+    #25121d
+  );
+  box-shadow: 0 25px 80px #0008;
+  transform: rotate(-1deg);
+}
+
+.photo-inner {
+  height: min(115vw, 570px);
+  max-height: 570px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #281622;
+  position: relative;
+}
+
+.photo-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-placeholder {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 25px;
+  color: #f2cbd8;
+  line-height: 1.7;
+}
+
+.photo-caption {
+  font: italic 1rem 'Playfair Display', serif;
+  color: #fff0f5;
+  margin: 18px 0 5px;
+}
+
+/* LDR SECTION */
+
+.ldr-panel {
+  max-width: 720px;
+  margin: 35px auto 0;
+  padding: 40px 25px;
+  border: 1px solid #ffffff1c;
+  border-radius: 24px;
+  background: linear-gradient(
+    145deg,
+    #ffffff0c,
+    #ffffff03
+  );
+}
+
+.ldr-quote {
+  font: italic clamp(1.5rem, 4vw, 2.35rem)/1.5
+  'Playfair Display', serif;
+  color: #ffe3ed;
+  margin: 10px auto 22px;
+}
+
+.ldr-panel p {
+  line-height: 1.9;
+  color: #d7c2cb;
+}
+
+/* FINAL PROPOSAL */
+
+.final-section {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.final-question {
+  font: 500 clamp(2rem, 6vw, 3.7rem)/1.25
+  'Playfair Display', serif;
+  color: var(--pink);
+  max-width: 700px;
+  margin: 24px auto;
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+#response {
+  min-height: 70px;
+  margin-top: 28px;
+  color: var(--pink);
+  font: 1.35rem 'Playfair Display', serif;
+  line-height: 1.6;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 30px 18px 45px;
+  color: #a9919d;
+  font-size: .75rem;
+  letter-spacing: 1px;
+}
+
+/* MUSIC BUTTON */
+
+.music-control {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  border: 1px solid #e9b6ca66;
+  border-radius: 999px;
+  background: #21121dcc;
+  backdrop-filter: blur(14px);
+  color: #ffeaf1;
+  box-shadow: 0 8px 30px #0005;
+}
+
+.music-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--pink);
+  box-shadow: 0 0 12px var(--pink);
+}
+
+.music-control.playing .music-dot {
+  animation: heartbeat 1s infinite;
+}
+
+/* FLOATING HEARTS */
+
+#floaters {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 30;
+}
+
+.floater {
+  position: absolute;
+  bottom: -30px;
+  animation: rise 5s linear forwards;
+  opacity: .8;
+}
+
+@keyframes rise {
+  to {
+    transform: translateY(-110vh) rotate(35deg);
+    opacity: 0;
+  }
+}
+
+/* SCROLL ANIMATION */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity .8s ease,
+    transform .8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* MOBILE */
+
+@media(max-width: 560px) {
+
+  section {
+    padding: 78px 19px;
+  }
+
+  .hero h1 {
+    letter-spacing: -1px;
+  }
+
+  .letter-card {
+    padding: 27px 22px;
+  }
+
+  .ldr-panel {
+    padding: 30px 20px;
+  }
+
+  .music-control {
+    right: 12px;
+    bottom: 12px;
+    font-size: .8rem;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="floaters"></div>
+
+<!-- BACKGROUND MUSIC -->
+<audio
+  id="bgMusic"
+  src="song.mp3"
+  loop
+  preload="none">
+</audio>
+
+
+<!-- HERO SECTION -->
+
+<header class="hero" id="top">
+
+  <div class="hero-inner">
+
+    <div class="heart-mark">♡</div>
+
+    <div class="eyebrow">
+      A little page from my heart
+    </div>
+
+    <h1>
+      For You,<br>
+      <em>Always.</em>
+    </h1>
+
+    <p class="hero-copy">
+      কিছু অনুভূতি শুধু কথায় বোঝানো যায় না।
+      তাই তোমার জন্য ছোট্ট একটা জায়গা বানালাম—
+      আমাদের গল্পের, কিছু না বলা কথার,
+      আর একটা প্রশ্নের।
+    </p>
+
+    <button class="primary" onclick="beginExperience()">
+      Open your little surprise ♡
+    </button>
+
+    <div class="scroll-note">
+      Made with love · Just for you
+    </div>
+
+  </div>
+
+</header>
+
+
+<!-- LOVE LETTER SECTION -->
+
+<section class="reveal" id="letter">
+
+  <div class="section-tag">
+    01 · A letter for you
+  </div>
+
+  <h2>
+    Some words I kept<br>
+    close to my heart.
+  </h2>
+
+  <p class="intro">
+    একটু সময় নিয়ে পড়ো।
+    প্রতিটা কথাই তোমার জন্য।
+  </p>
+
+  <div class="rule"></div>
+
+  <article class="letter-card">
+
+    <p>প্রিয় সুপর্ণা,</p>
+
+    <p>
+      তোমাকে একটা কথা অনেকদিন ধরে
+      ঠিকভাবে বলা হয়নি। আমরা হয়তো সবসময়
+      পাশাপাশি থাকতে পারি না, কিন্তু তোমার
+      সঙ্গে কথা বলা, তোমার হাসি, ছোট ছোট
+      অভিমান আর আমাদের প্রতিদিনের গল্প—
+      এসব আমার কাছে ভীষণ special.
+    </p>
+
+    <p>
+      আমাদের সম্পর্কটা তো আগেই শুরু হয়েছে।
+      তবুও তোমাকে কখনও সুন্দর করে propose
+      করা হয়নি। তাই আজ নতুন করে বলতে চাই—
+      তোমাকে আমার জীবনের গল্পে পাওয়া
+      আমার কাছে সত্যিই অনেক সুন্দর একটা ব্যাপার।
+    </p>
+
+    <p>
+      দূরত্ব থাকুক, ব্যস্ততা থাকুক—
+      আমি চাই আমরা একে অপরকে বুঝি,
+      সম্মান করি, বিশ্বাস রাখি, আর ছোট ছোট
+      যত্ন দিয়ে এই সম্পর্কটাকে সুন্দর করে
+      এগিয়ে নিয়ে যাই।
+    </p>
+
+    <p>
+      তোমার সঙ্গে আরও অনেক গল্প, হাসি আর
+      স্মৃতি তৈরি করতে চাই।
+      No matter how far, you matter to me.
+    </p>
+
+    <p class="signature">
+      With all my heart,<br>
+      Ayan ♡
+    </p>
+
+  </article>
+
+</section>
+
+
+<!-- ONE PHOTO SECTION -->
+
+<section class="reveal" id="our-photo">
+
+  <div class="section-tag">
+    02 · My favourite view
+  </div>
+
+  <h2>
+    One picture.<br>
+    A thousand feelings.
+  </h2>
+
+  <p class="intro">
+    সব ছবির মধ্যে এই একটা মুহূর্ত
+    আমার কাছে আলাদা।
+  </p>
+
+  <div class="photo-frame">
+
+    <div class="photo-inner">
+
+      <div class="photo-placeholder" id="photoPlaceholder">
+        তোমাদের একসঙ্গে তোলা ছবিটি এখানে বসাও
+        <br>
+        <small>
+          Rename your photo to
+          <b>our-photo.jpg</b>
+        </small>
+      </div>
+
+      <img
+        src="our-photo.jpg"
+        alt="Our special photo"
+        id="couplePhoto"
+        onload="document.getElementById('photoPlaceholder').style.display='none'"
+        onerror="this.style.display='none'"
+      >
+
+    </div>
+
+    <div class="photo-caption">
+      A little piece of us ♡
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- LDR SECTION -->
+
+<section class="reveal">
+
+  <div class="section-tag">
+    03 · Miles apart
+  </div>
+
+  <h2>
+    Different places.<br>
+    <em style="color:var(--pink)">
+      One connection.
+    </em>
+  </h2>
+
+  <div class="ldr-panel">
+
+    <div class="heart-mark">✧</div>
+
+    <div class="ldr-quote">
+      “দূরত্ব শুধু জায়গার মাঝে,
+      অনুভূতির মাঝে নয়।”
+    </div>
+
+    <p>
+      Maybe I can't be there for every little moment,
+      but I want to keep showing up—with honesty,
+      patience, respect and care.
+      আমাদের দেখা হওয়ার অপেক্ষাটাও
+      আমাদের গল্পের একটা সুন্দর অংশ হয়ে থাকুক।
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- FINAL PROPOSAL -->
+
+<section class="final-section reveal" id="proposal">
+
+  <div class="section-tag">
+    04 · One little question
+  </div>
+
+  <div class="heart-mark">♡</div>
+
+  <h2>And now…</h2>
+
+  <p class="intro">
+    আমাদের গল্পটা তো আগেই শুরু হয়েছে।
+    আজ শুধু নতুন করে, মন থেকে তোমাকে
+    একটা কথা জিজ্ঞাসা করতে চাই—
+  </p>
+
+  <div class="final-question">
+    Will you accept my proposal? ❤️
+  </div>
+
+  <p class="intro">
+    Not to start our story again,
+    but to celebrate the beautiful story
+    we are already writing together.
+  </p>
+
+  <div class="buttons">
+
+    <button class="primary" onclick="sayYes()">
+      YES, ALWAYS ♡
+    </button>
+
+    <button class="secondary" onclick="sendLove()">
+      Sending you a virtual hug
+    </button>
+
+  </div>
+
+  <div id="response" aria-live="polite"></div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+  Made with love · [Ayan] → [Suparna] ♡
+</footer>
+
+
+<!-- MUSIC PLAYER -->
+
+<button
+  class="music-control"
+  id="musicButton"
+  onclick="toggleMusic()"
+  aria-label="Play or pause background music">
+
+  <span class="music-dot"></span>
+
+  <span id="musicLabel">
+    Play our song ♫
+  </span>
+
+</button>
+
+
+<script>
+
+// MUSIC PLAYER
+
+const music = document.getElementById('bgMusic');
+
+const musicButton =
+  document.getElementById('musicButton');
+
+const musicLabel =
+  document.getElementById('musicLabel');
+
+
+function beginExperience() {
+
+  document.getElementById('letter')
+    .scrollIntoView({ behavior: 'smooth' });
+
+  playMusic();
+
+  makeHearts(12);
+
+}
+
+
+async function playMusic() {
+
+  try {
+
+    await music.play();
+
+    musicButton.classList.add('playing');
+
+    musicLabel.textContent = 'Pause music ♫';
+
+  } catch (error) {
+
+    musicLabel.textContent = 'Tap to play song ♫';
+
+  }
+
+}
+
+
+function toggleMusic() {
+
+  if (music.paused) {
+
+    playMusic();
+
+  } else {
+
+    music.pause();
+
+    musicButton.classList.remove('playing');
+
+    musicLabel.textContent = 'Play our song ♫';
+
+  }
+
+}
+
+
+// FLOATING HEART ANIMATION
+
+function makeHearts(amount = 20) {
+
+  const area =
+    document.getElementById('floaters');
+
+  for (let i = 0; i < amount; i++) {
+
+    const item =
+      document.createElement('span');
+
+    item.className = 'floater';
+
+    item.textContent =
+      ['♡', '♥', '✦'][
+        Math.floor(Math.random() * 3)
+      ];
+
+    item.style.left =
+      Math.random() * 100 + '%';
+
+    item.style.fontSize =
+      (13 + Math.random() * 22) + 'px';
+
+    item.style.color = [
+      '#f0a9c2',
+      '#dfc18c',
+      '#fff0f5'
+    ][Math.floor(Math.random() * 3)];
+
+    item.style.animationDuration =
+      (3.5 + Math.random() * 3) + 's';
+
+    area.appendChild(item);
+
+    setTimeout(() => item.remove(), 7000);
+
+  }
+
+}
+
+
+// YES BUTTON
+
+function sayYes() {
+
+  document.getElementById('response').innerHTML =
+
+    'You made this little moment unforgettable. ❤️<br>' +
+
+    '<small style="font: .85rem DM Sans;color:#d9c3cd">' +
+
+    'Here’s to more memories, more laughter and more us.' +
+
+    '</small>';
+
+  makeHearts(42);
+
+}
+
+
+// VIRTUAL HUG BUTTON
+
+function sendLove() {
+
+  document.getElementById('response').textContent =
+
+    'A warm virtual hug, sent all the way to you. 🫶';
+
+  makeHearts(24);
+
+}
+
+
+// SCROLL REVEAL ANIMATION
+
+const observer = new IntersectionObserver(entries => {
+
+  entries.forEach(entry => {
+
+    if (entry.isIntersecting) {
+
+      entry.target.classList.add('visible');
+
+      observer.unobserve(entry.target);
+
+    }
+
+  });
+
+}, {
+  threshold: 0.12
+});
+
+
+document.querySelectorAll('.reveal').forEach(section => {
+
+  observer.observe(section);
+
+});
+
+</script>
+
+</body>
+</html>
